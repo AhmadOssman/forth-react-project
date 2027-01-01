@@ -6,7 +6,7 @@ import { Axios } from "../../../Api/axios";
 import { CAT } from "../../../Api/Api";
 
 import Logo from "../../../assets/images/Logo.png";
-import Cart from "../../../assets/Icons/Cart.png";
+import Cart from "../../../assets/Icons/cart.png";
 
 import Profile from "../../../assets/Icons/Profile.png";
 import StringSlice from "../../../helpers/StringSlice";
