@@ -1,6 +1,6 @@
 import ReactPaginate from "react-paginate";
 //import ReactDOM from 'react-dom';
-import "./Pagination.css";
+import "./pagination.css";
 
 export default function PaginatedItems({ itemsPerPage, total, setPage }) {
   const pageCount = total / itemsPerPage;   //data.length 
