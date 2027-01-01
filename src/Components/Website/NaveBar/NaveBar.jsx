@@ -5,10 +5,10 @@ import { Link } from "react-router-dom"; // 7.6k (gzipped: 3k)
 import { Axios } from "../../../Api/axios";
 import { CAT } from "../../../Api/Api";
 
-import Logo from "../../../Assets/images/Logo.png";
-import Cart from "../../../Assets/Icons/Cart.png";
+import Logo from "../../../assets/images/Logo.png";
+import Cart from "../../../assets/Icons/Cart.png";
 
-import Profile from "../../../Assets/Icons/Profile.png";
+import Profile from "../../../assets/Icons/Profile.png";
 import StringSlice from "../../../helpers/StringSlice";
 import SkeletonShow from "../Skeleton/Skeleton";
 
